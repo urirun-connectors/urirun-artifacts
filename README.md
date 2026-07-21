@@ -54,7 +54,7 @@ pytest -q
 ## Powiązane
 
 - Rdzeń: [if-uri/urirun](https://github.com/if-uri/urirun)
-- Widoki/HTML: [if-uri/urirun-widgets](https://github.com/if-uri/urirun-widgets)
+- Widoki/HTML: [urirun-connectors/urirun-widgets](https://github.com/urirun-connectors/urirun-widgets)
 - Hub connectorów: [connect.ifuri.com](https://connect.ifuri.com)
 
 ---

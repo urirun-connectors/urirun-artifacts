@@ -18,7 +18,7 @@ test = ["pytest>=8"]
 
 [project.urls]
 Homepage = "https://connect.ifuri.com/connectors/artifact"
-Repository = "https://github.com/if-uri/urirun-artifacts"
+Repository = "https://github.com/urirun-connectors/urirun-artifacts"
 
 [project.scripts]
 urirun-artifact = "urirun_artifacts.core:main"

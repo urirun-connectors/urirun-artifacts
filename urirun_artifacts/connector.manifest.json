@@ -46,10 +46,10 @@
     }
   ],
   "provenance": "verified",
-  "docsUrl": "https://github.com/if-uri/urirun-artifacts",
+  "docsUrl": "https://github.com/urirun-connectors/urirun-artifacts",
   "install": {
     "mode": "urirun-extra",
-    "pipSpec": "urirun-artifacts @ git+https://github.com/if-uri/urirun-artifacts.git@v0.1.0"
+    "pipSpec": "urirun-artifacts @ git+https://github.com/urirun-connectors/urirun-artifacts.git@v0.1.0"
   },
   "adapterKinds": ["local-function"]
 }
